@@ -1,0 +1,15 @@
+.idea/
+.vscode/
+.DS_Store
+node_modules/
+dist/
+build/
+.npm-cache/
+.pytest_cache/
+__pycache__/
+.venv/
+target/
+*.log
+uploads/
+backend/target/
+frontend/dist/
